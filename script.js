@@ -7,11 +7,12 @@ const TRANSLATIONS = {
     "nav.teaching": "Teaching",
     "nav.connect": "Connect",
     "hero.badge": "Profile",
-    "hero.summary": "Assistant Professor in Computer Engineering Department, Bina Nusantara University. Focused on Applied Computer Networks, Indoor Positioning Systems, Internet of Things (IoT), and Embedded Systems.",
+    "hero.summary": "Assistant Professor in Computer Engineering Department, Faculty of Engineering, Bina Nusantara University. Focused on Applied Computer Networks, Indoor Positioning Systems, Internet of Things (IoT), and Embedded Systems.",
     "hero.ctaEmail": "Contact via Email",
     "fact.roleLabel": "Position",
-    "fact.roleValue": "Assistant Professor (Lektor)",
+    "fact.rankLabel": "Academic Rank",
     "fact.deptLabel": "Department",
+    "fact.facultyLabel": "Faculty",
     "fact.instLabel": "Institution",
     "about.eyebrow": "Academic Profile",
     "about.title": "Leadership & Education",
@@ -65,8 +66,7 @@ const TRANSLATIONS = {
     "teach.achTitle": "Achievement",
     "teach.certsTitle": "Professional Certifications",
     "connect.eyebrow": "Profiles & Links",
-    "connect.title": "Connect with Me",
-    "footer.note": "Computer Engineering Department, BINUS University"
+    "connect.title": "Connect with Me"
   },
   id: {
     "nav.about": "Profil",
@@ -76,11 +76,12 @@ const TRANSLATIONS = {
     "nav.teaching": "Pengajaran",
     "nav.connect": "Tautan",
     "hero.badge": "Profile",
-    "hero.summary": "Assistant Professor (Lektor) di Jurusan Teknik Komputer, Universitas Bina Nusantara. Berfokus pada Jaringan Komputer Terapan, Indoor Positioning Systems, Internet of Things (IoT), dan Sistem Tertanam.",
+    "hero.summary": "Assistant Professor (Lektor) di Jurusan Teknik Komputer, Fakultas Teknik, Universitas Bina Nusantara. Berfokus pada Jaringan Komputer Terapan, Indoor Positioning Systems, Internet of Things (IoT), dan Sistem Tertanam.",
     "hero.ctaEmail": "Hubungi via Email",
-    "fact.roleLabel": "Jabatan Akademik",
-    "fact.roleValue": "Assistant Professor (Lektor)",
+    "fact.roleLabel": "Jabatan",
+    "fact.rankLabel": "Jabatan Akademik",
     "fact.deptLabel": "Program Studi",
+    "fact.facultyLabel": "Fakultas",
     "fact.instLabel": "Institusi",
     "about.eyebrow": "Profil Akademik",
     "about.title": "Kepemimpinan & Pendidikan",
@@ -134,8 +135,7 @@ const TRANSLATIONS = {
     "teach.achTitle": "Penghargaan & Prestasi",
     "teach.certsTitle": "Sertifikasi Profesional",
     "connect.eyebrow": "Profil & Tautan",
-    "connect.title": "Terhubung dengan Saya",
-    "footer.note": "Jurusan Teknik Komputer, Universitas Bina Nusantara"
+    "connect.title": "Terhubung dengan Saya"
   }
 };
 
